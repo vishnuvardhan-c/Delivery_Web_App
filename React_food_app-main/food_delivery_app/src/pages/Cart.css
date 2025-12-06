@@ -1,0 +1,110 @@
+.cart {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+.cart {
+  padding-top: 90px; /* navbar height fix */
+}
+
+.cart h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #333;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.cart h3 {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: #444;
+  animation: slideIn 0.8s ease-in-out;
+}
+
+.checkout-btn {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #ff6347;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #e5533d;
+  transform: scale(1.05);
+}
+.explore-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #e65a00;
+  transform: scale(1.05);
+}
+
+/* ✅ Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ✅ Responsive tweaks */
+@media (max-width: 768px) {
+  .cart {
+    padding: 1rem;
+  }
+
+  .cart h2 {
+    font-size: 1.6rem;
+  }
+
+  .cart h3 {
+    font-size: 1.3rem;
+  }
+
+  .checkout-btn {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart h2 {
+    font-size: 1.4rem;
+  }
+
+  .checkout-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+  }
+}

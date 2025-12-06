@@ -1,0 +1,133 @@
+.checkout-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2.5rem;
+  max-width: 1200px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Two Panels */
+.checkout-left,
+.checkout-right {
+  flex: 1;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.8s ease;
+}
+
+.checkout-left:hover,
+.checkout-right:hover {
+  transform: scale(1.01);
+  transition: 0.3s ease;
+}
+
+.checkout-left h2,
+.checkout-right h2 {
+  margin-bottom: 1.5rem;
+  color: #ff6347;
+  font-size: 1.8rem;
+}
+
+/* Inputs */
+.checkout-left input {
+  width: 100%;
+  padding: 0.9rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.checkout-left input:focus {
+  border: 1px solid #ff6347;
+  outline: none;
+  box-shadow: 0 0 6px rgba(255, 99, 71, 0.2);
+  background-color: #fffdfb;
+}
+
+/* Payment Methods */
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.payment-methods label {
+  cursor: pointer;
+  font-size: 1.05rem;
+}
+
+/* QR Section */
+.qr-section {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  animation: scaleFade 0.5s ease-in-out;
+}
+
+.qr-section img {
+  width: 180px;
+  height: 180px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Place Order Button */
+.place-order-btn {
+  background-color: #ff6347;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.place-order-btn:hover {
+  background-color: #e5533d;
+  transform: scale(1.03);
+}
+
+/* Bottom Quote */
+.checkout-quote {
+  margin-top: 2rem;
+  font-style: italic;
+  color: #777;
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleFade {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .checkout-container {
+    flex-direction: column;
+  }
+
+  .checkout-left,
+  .checkout-right {
+    margin-bottom: 1.5rem;
+  }
+}

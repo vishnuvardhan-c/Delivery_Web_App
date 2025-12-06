@@ -1,0 +1,133 @@
+/* Prevent horizontal scroll */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* CART ITEM WRAPPER */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.cart-item:hover {
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  transform: scale(1.01);
+}
+
+/* ITEM IMAGE */
+.cart-item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* DETAILS */
+.cart-details {
+  flex: 1;
+  min-width: 180px;
+}
+
+.cart-details h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.cart-details p {
+  margin: 4px 0;
+  color: #666;
+}
+
+/* QUANTITY BUTTONS */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 6px;
+}
+
+.quantity-controls button {
+  padding: 0.4rem 0.7rem;
+  background: #ff6347;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.quantity-controls button:hover {
+  background: #e5533d;
+  transform: scale(1.05);
+}
+
+.quantity-controls span {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* PRICE */
+.item-price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+/* ------------ RESPONSIVE DESIGN ------------- */
+
+/* Tablets */
+@media (max-width: 800px) {
+  .cart-item {
+    gap: 1rem;
+  }
+
+  .cart-item img {
+    width: 85px;
+    height: 85px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .cart-item img {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  .quantity-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .quantity-controls button {
+    flex: 1;
+    padding: 0.6rem;
+  }
+
+  .item-price {
+    margin-top: 5px;
+    font-size: 1rem;
+  }
+}

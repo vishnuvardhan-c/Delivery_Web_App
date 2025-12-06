@@ -1,0 +1,126 @@
+/* MAIN NAV */
+.navbar {
+  width: 100%;
+  background: black;
+  padding: 12px 25px;
+  position: fixed;
+  top: 0;
+  z-index: 200;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+}
+
+/* LOGO */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff6600;
+  text-decoration: none;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+.nav-links a {
+  color: white;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #ff8c42;
+}
+
+/* CART + AUTH */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cart-count {
+  background: red;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 11px;
+  color: white;
+  position: relative;
+  top: -10px;
+}
+
+/* AUTH BUTTON */
+.auth-btn {
+  padding: 10px 20px;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.auth-btn:hover {
+  background: #e65a00;
+}
+
+/* MOBILE HAMBURGER */
+.mobile-toggle {
+  background: none;
+  border: none;
+  color: white;
+  display: none;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255,255,255,0.9);
+    padding: 15px;
+    position: absolute;
+    right: 10px;
+    top: 60px;
+    border-radius: 12px;
+    gap: 10px;
+    width: 160px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+  }
+
+  .mobile-menu a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+  }
+
+  .mobile-auth,
+  .mobile-logout {
+    background: #ff6600;
+    color: white;
+    text-align: center;
+  }
+}

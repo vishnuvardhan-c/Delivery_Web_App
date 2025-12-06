@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+.thankyou {
+  padding: 3rem 2rem;
+  text-align: center;
+  background: linear-gradient(to right, #fff1e6, #ffe0e0);
+  min-height: 100vh;
+  width: 100%;
+}
+
+.thankyou h1 {
+  font-size: 2.8rem;
+  color: #ff4d4f;
+  font-weight: bold;
+  animation: fadeIn 1s ease;
+}
+
+.thankyou p {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+/* ---------- TRUCK ROAD ---------- */
+.truck-road {
+  position: relative;
+  height: 100px;
+  width: 95%;
+  max-width: 700px;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* 🚚 TRUCK (Moves Right ➜ Left) */
+.truck {
+  font-size: 3rem;
+  position: absolute;
+  top: 10px;
+  animation: moveTruck 6.5s linear infinite;
+}
+
+
+.smoke {
+  font-size: 2.3rem;
+  position: absolute;
+  top: 30px;
+  opacity: 0.7;
+  animation: smokeMove 6.5s linear infinite;
+}
+
+
+@keyframes moveTruck {
+  0% { transform: translateX(100vw); }
+  100% { transform: translateX(-150px); }
+}
+
+
+@keyframes smokeMove {
+  0% { transform: translateX(120vw) scale(1); opacity: 1; }
+  100% { transform: translateX(-50vw) scale(0.2); opacity: 0; }
+}
+
+
+.order-again-btn {
+  margin-top: 2.3rem;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-again-btn:hover {
+  background-color: #e94440;
+  transform: scale(1.05);
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+@media(max-width:480px) {
+  .thankyou h1 { font-size: 2rem; }
+  .truck { font-size: 2.3rem; }
+  .order-again-btn { width: 100%; }
+}

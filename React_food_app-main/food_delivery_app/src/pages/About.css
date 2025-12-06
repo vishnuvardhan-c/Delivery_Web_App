@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.about {
+  padding: 3rem 2rem;
+  background: linear-gradient(120deg, #edd9d9, #efc8c8, #f4dacd);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  animation: fadeIn 1s ease-in-out;
+  color: #333;
+}
+
+.about h2 {
+  font-size: 2.8rem;
+  color: #ff4d4f;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  animation: slideDown 0.6s ease-out;
+}
+
+.about-intro {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 850px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.8;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  animation: fadeUp 1s ease;
+}
+
+/* Specials section */
+.specials h3,
+.today-specials h3 {
+  font-size: 2rem;
+  color: #ff4d4f;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  animation: fadeUp 0.7s ease;
+}
+
+.specials ul {
+  list-style: none;
+  padding: 0;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.specials ul li {
+  margin: 0.8rem 0;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.specials ul li:hover {
+  transform: scale(1.03);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Today's Specials grid */
+.special-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.item-card {
+  width: 200px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  backdrop-filter: blur(6px);
+}
+
+.item-card img {
+  width: 100%;
+  border-radius: 12px;
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.item-card p {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+.item-card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+.item-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Inspirational Quote */
+.about-footer {
+  margin-top: 4rem;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: #222;
+  animation: quoteFade 1.5s ease-in-out;
+  position: relative;
+  padding-top: 2rem;
+}
+
+.about-footer::before {
+  content: "“";
+  font-size: 3rem;
+  color: #ff4d4f;
+  position: absolute;
+  left: 10%;
+  top: 0;
+}
+
+.about-footer::after {
+  content: "”";
+  font-size: 3rem;
+  color: #ff4d4f;
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes quoteFade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* 🌐 Responsive Design */
+@media (max-width: 768px) {
+  .about {
+    padding: 2rem 1rem;
+  }
+
+  .about h2 {
+    font-size: 2rem;
+  }
+
+  .about-intro {
+    font-size: 1rem;
+    padding: 1.2rem;
+  }
+
+  .specials h3,
+  .today-specials h3 {
+    font-size: 1.5rem;
+  }
+
+  .specials ul li {
+    font-size: 0.95rem;
+    padding: 0.9rem 1.2rem;
+  }
+
+  .special-items {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item-card {
+    width: 90%;
+  }
+
+  .item-card img {
+    height: 180px;
+  }
+
+  .about-footer {
+    font-size: 1rem;
+    padding-top: 1.5rem;
+  }
+
+  .about-footer::before,
+  .about-footer::after {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about h2 {
+    font-size: 1.6rem;
+  }
+
+  .about-intro {
+    font-size: 0.95rem;
+  }
+
+  .specials h3,
+  .today-specials h3 {
+    font-size: 1.3rem;
+  }
+
+  .about-footer {
+    font-size: 0.9rem;
+  }
+
+  .about-footer::before,
+  .about-footer::after {
+    font-size: 1.8rem;
+    left: 5%;
+    right: 5%;
+  }
+}
